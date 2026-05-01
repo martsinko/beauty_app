@@ -21,9 +21,23 @@ class SlotChipWidget extends StatelessWidget {
     return Tooltip(
       message: slot.reason ?? '',
       child: GestureDetector(
-        onTap: slot.isAvailable
-            ? () => context.read<NewAppointmentCubit>().selectSlot(slot)
-            : null,
+        onTap: () {
+          if (slot.isAvailable) {
+            context.read<NewAppointmentCubit>().selectSlot(slot);
+            return;
+          }
+
+          if (slot.reason == null || slot.reason!.isEmpty) return;
+
+          ScaffoldMessenger.of(context)
+            ..hideCurrentSnackBar()
+            ..showSnackBar(
+              SnackBar(
+                content: Text('${slot.startTime}: ${slot.reason}'),
+                duration: const Duration(seconds: 2),
+              ),
+            );
+        },
         child: AnimatedContainer(
           duration: const Duration(milliseconds: 200),
           decoration: BoxDecoration(
