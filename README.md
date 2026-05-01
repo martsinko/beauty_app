@@ -1,3 +1,7 @@
+<img width="1206" height="2622" alt="Simulator Screenshot - iPhone 16 Pro - 2026-05-01 at 16 14 19" src="https://github.com/user-attachments/assets/f423d114-14b8-4798-a9e4-80dd32e83f82" />
+<img width="1206" height="2622" alt="Simulator Screenshot - iPhone 16 Pro - 2026-05-01 at 15 57 56" src="https://github.com/user-attachments/assets/6b8962f5-a5fa-4694-93ea-094f195ffc39" />
+<img width="1206" height="2622" alt="Simulator Screenshot - iPhone 16 Pro - 2026-05-01 at 15 57 44" src="https://github.com/user-attachments/assets/94e81cb9-02d2-4942-baef-72a548307ccb" />
+<img width="1206" height="2622" alt="Simulator Screenshot - iPhone 16 Pro - 2026-05-01 at 15 57 34" src="https://github.com/user-attachments/assets/6df3c71d-fd47-49c4-9b06-4dc2027d3674" />
 # Beauty App
 
 Тестове завдання: екран `Новий запис` для майстра б'юті-сфери з вибором послуги, дати та вільного часу.
